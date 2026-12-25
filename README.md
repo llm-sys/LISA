@@ -1,6 +1,6 @@
 # LISA: Head-Fused Linear Indexing for Efficient Sparse Attention
 
-**ICLR 2027** · [Paper](lisa.pdf)
+**ICLR 2027** · [Paper on alphaXiv](https://www.alphaxiv.org/abs/2611.lisa-head-fused-sparse-attention) · [PDF](lisa.pdf) · [Citation](#citation)
 
 LISA is a training-free sparse-attention indexer. This release contains its
 core kernels and adapters for vLLM and SGLang.
@@ -168,7 +168,20 @@ unsupported for GLM.
 ## License
 
 Original code is [Apache-2.0](LICENSE). Third-party attributions and licenses
-are in [NOTICE](NOTICE). Please cite the accompanying [paper](lisa.pdf).
+are in [NOTICE](NOTICE).
+
+## Citation
+
+```bibtex
+@misc{pan2026lisa,
+  title = {LISA: Head-Fused Linear Indexing for Efficient Sparse Attention},
+  author = {Pan, Zhixin and Meng, Fanxu and Wang, Zhaohui and Fang, Taosong and Zhang, Muhan},
+  year = {2026},
+  publisher = {alphaXiv},
+  url = {https://www.alphaxiv.org/abs/2611.lisa-head-fused-sparse-attention},
+  keywords = {Natural Language Processing (cs.CL), Machine Learning (cs.LG), Sparse Attention, Long-Context Inference, Efficient Indexing, Transformer Models}
+}
+```
 
 ## Authors
 
