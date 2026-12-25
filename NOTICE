@@ -8,7 +8,7 @@ The DeepGEMM compatibility patch is derived from DeepGEMM.
 The linear kernels include code derived from LiteTopK:
 https://github.com/Heisenberg-Yin/LiteTopK
 The threshold Top-M selector includes code derived from MiSA:
-https://github.com/MuLabPKU/TransArch/tree/main/MISA_preprint
+https://github.com/fxmeng/MISA
 
 FlashMLA / DeepSeek
 ===================
