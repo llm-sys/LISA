@@ -1,6 +1,6 @@
 # LISA: Head-Fused Linear Indexing for Efficient Sparse Attention
 
-[Paper](lisa.pdf)
+**ICLR 2027** · [Paper](lisa.pdf)
 
 LISA is a training-free sparse-attention indexer. This release contains its
 core kernels and adapters for vLLM and SGLang.
@@ -28,11 +28,11 @@ environments; pip resolves the remaining framework dependencies. Both tested
 environments passed `pip check`. Installation from an empty environment has not
 yet been tested.
 
-Clone LISA, then install one framework and LISA in its own environment:
+Clone LISA, then install one framework and LISA in its own environment. For a local checkout, start in the project root and skip the first two commands.
 
 ```bash
-git clone https://github.com/MuLabPKU/TransArch.git
-cd TransArch/LISA
+git clone https://github.com/MuLabPKU/LISA.git
+cd LISA
 python3.12 -m venv .venv-vllm
 source .venv-vllm/bin/activate
 python -m pip install -r requirements-vllm.txt
