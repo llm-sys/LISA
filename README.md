@@ -31,7 +31,7 @@ yet been tested.
 Clone LISA, then install one framework and LISA in its own environment. For a local checkout, start in the project root and skip the first two commands.
 
 ```bash
-git clone https://github.com/MuLabPKU/LISA.git
+git clone https://github.com/fxmeng/LISA.git
 cd LISA
 python3.12 -m venv .venv-vllm
 source .venv-vllm/bin/activate
